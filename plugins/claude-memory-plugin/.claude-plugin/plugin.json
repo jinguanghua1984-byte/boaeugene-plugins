@@ -1,0 +1,9 @@
+{
+  "name": "claude-memory-plugin",
+  "version": "1.0.0",
+  "description": "Persistent memory for Claude Code powered by OpenViking sessions",
+  "author": {
+    "name": "BoaEugene"
+  },
+  "keywords": ["memory", "viking"]
+}

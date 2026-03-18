@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "boaeugene-plugins",
+  "description": "BoaEugene 的 Claude Code 插件集合 - 提供高效工作流的命令、代理和技能",
+  "owner": {
+    "name": "BoaEugene",
+    "email": "jinguanghua1984@gmail.com"
+  },
+  "metadata": {
+    "description": "个人定制的 Claude Code 插件市场"
+  },
+  "plugins": [
+    {
+      "name": "claude-memory-plugin",
+      "source": "./plugins/claude-memory-plugin",
+      "description": "claude code memory plugin",
+      "version": "1.0.0",
+      "author": {
+        "name": "BoaEugene"
+      },
+      "keywords": ["memory", "viking"],
+      "category": "utility"
+    }
+  ]
+}
